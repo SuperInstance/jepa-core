@@ -1,0 +1,8 @@
+[package]
+name = "jepa-core"
+version = "0.1.0"
+edition = "2021"
+description = "Pluggable JEPA predictor trait — weighted moving average, exponential smoothing, inverse-error reinforcement"
+license = "MIT"
+
+[dependencies]
